@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AlSafa — Premium Flights (Qatar‑inspired Template)</title>
+  <style>
+    :root{
+      --accent:#5b0b2e; /* deep burgundy */
+      --accent-2:#8a153f;
+      --muted:#6b7280;
+      --bg:#fbfbfc;
+      --card:#ffffff;
+      --glass:rgba(255,255,255,0.6);
+    }
+    *{box-sizing:border-box}
+    body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial;margin:0;color:#0b1220;background:linear-gradient(180deg, #fff 0%, #fbfbfc 100%)}
+    .wrap{max-width:1200px;margin:28px auto;padding:0 18px}
+    header{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:52px;height:52px;border-radius:12px;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:flex;align-items:center;justify-content:center;color:white;font-weight:800;font-size:18px}
+    nav a{margin-left:18px;color:var(--muted);text-decoration:none;font-weight:600}
+
+    .hero{position:relative;border-radius:14px;overflow:hidden;margin-top:12px;min-height:320px;display:flex;align-items:center}
+    .hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(180deg, rgba(91,11,46,0.55), rgba(138,21,63,0.25));}
+    .hero-bg{position:absolute;inset:0;background-image:url('https://images.unsplash.com/photo-1502920917128-1aa500764b0f?auto=format&fit=crop&w=1600&q=60');background-size:cover;background-position:center;filter:contrast(0.9) brightness(0.6)}
+    .hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1fr 420px;gap:22px;padding:28px;align-items:center}
+    h1{margin:0;font-size:30px;color:#fff}
+    p.lead{margin:8px 0 0;color:rgba(255,255,255,0.9)}
+
+    .card{background:var(--card);border-radius:12px;padding:16px;box-shadow:0 8px 30px rgba(10,12,20,0.12)}
+    .search{background:rgba(255,255,255,0.95);border-radius:10px;padding:14px}
+    label{font-size:12px;color:var(--muted);display:block;margin-bottom:6px}
+    input,select,button{width:100%;padding:10px;border-radius:8px;border:1px solid #e6e9ee;font-size:14px}
+    .row{display:flex;gap:10px}
+    .col{flex:1}
+    .btn-primary{background:var(--accent);color:#fff;border:none;font-weight:700;cursor:pointer;padding:12px;border-radius:9px}
+
+    .features{display:flex;gap:12px;margin-top:16px}
+    .feat{display:flex;gap:10px;align-items:center;color:#fff}
+    .feat .ico{width:46px;height:46px;border-radius:10px;background:rgba(255,255,255,0.12);display:flex;align-items:center;justify-content:center}
+
+    .sections{display:grid;grid-template-columns:1fr 320px;gap:18px;margin-top:18px}
+    .support{padding:18px;border-radius:12px;background:linear-gradient(180deg,#fff,#fff);box-shadow:0 6px 18px rgba(16,24,40,0.04)}
+
+    footer{margin-top:22px;color:var(--muted);font-size:14px}
+
+    @media(max-width:900px){
+      .hero-inner{grid-template-columns:1fr}
+      .sections{grid-template-columns:1fr}
+      nav{display:none}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">AS</div>
+        <div>
+          <div style="font-weight:800">AlSafa Airways</div>
+          <div style="font-size:12px;color:var(--muted)">Premium travel • Global network</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#">Book</a>
+        <a href="#">Manage</a>
+        <a href="#">Privilege Club</a>
+        <a href="#">Help</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div>
+          <h1>Discover luxury travel — made simple</h1>
+          <p class="lead">Search cheap fares, manage bookings, and join our loyalty program. Seamless experience across devices.</p>
+
+          <div class="features" style="margin-top:16px">
+            <div class="feat">
+              <div class="ico">✈</div>
+              <div>
+                <div style="font-weight:700">Extensive network</div>
+                <div style="font-size:13px;opacity:0.9">Hundreds of global routes</div>
+              </div>
+            </div>
+            <div class="feat">
+              <div class="ico">💺</div>
+              <div>
+                <div style="font-weight:700">Comfort & classes</div>
+                <div style="font-size:13px;opacity:0.9">Economy → First</div>
+              </div>
+            </div>
+            <div class="feat">
+              <div class="ico">⭐</div>
+              <div>
+                <div style="font-weight:700">Privilege Club</div>
+                <div style="font-size:13px;opacity:0.9">Earn & redeem miles</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <form class="search card" aria-label="Flight search">
+            <div style="font-weight:800;margin-bottom:10px;color:var(--accent)">Book a flight</div>
+
+            <div class="row">
+              <div class="col">
+                <label>From</label>
+                <input type="text" placeholder="City or airport (e.g. KHI)" />
+              </div>
+              <div style="width:120px">
+                <label>Class</label>
+                <select>
+                  <option>Economy</option>
+                  <option>Premium Economy</option>
+                  <option>Business</option>
+                  <option>First</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="row" style="margin-top:10px">
+              <div class="col">
+                <label>To</label>
+                <input type="text" placeholder="City or airport (e.g. DOH)" />
+              </div>
+              <div style="width:120px">
+                <label>Passengers</label>
+                <select>
+                  <option>1</option>
+                  <option>2</option>
+                  <option>3</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="row" style="margin-top:10px">
+              <div class="col">
+                <label>Departure</label>
+                <input type="date" />
+              </div>
+              <div class="col">
+                <label>Return (optional)</label>
+                <input type="date" />
+              </div>
+            </div>
+
+            <div style="margin-top:12px;display:flex;gap:10px">
+              <button class="btn-primary" type="button">Search flights</button>
+              <button type="button" style="border-radius:8px;padding:10px;border:1px solid #eee;background:white;cursor:pointer">Advanced</button>
+            </div>
+
+            <div style="margin-top:10px;font-size:13px;color:var(--muted)">Popular: <strong>KHI → DOH</strong>, <strong>ISB → LHR</strong></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="sections">
+      <div>
+        <div class="card">
+          <h3 style="margin-top:0">Privilege Club</h3>
+          <p style="color:var(--muted)">Join our loyalty program to collect miles, enjoy tier benefits, and access business lounges.</p>
+
+          <div style="display:flex;gap:12px;margin-top:12px;flex-wrap:wrap">
+            <div style="flex:1;min-width:160px;padding:12px;border-radius:10px;background:linear-gradient(180deg,#fff,#fff);box-shadow:0 6px 18px rgba(12,20,30,0.04)">
+              <div style="font-weight:800">Earn miles</div>
+              <div style="font-size:13px;color:var(--muted)">On flights, partners & offers</div>
+            </div>
+            <div style="flex:1;min-width:160px;padding:12px;border-radius:10px;background:linear-gradient(180deg,#fff,#fff);box-shadow:0 6px 18px rgba(12,20,30,0.04)">
+              <div style="font-weight:800">Redeem</div>
+              <div style="font-size:13px;color:var(--muted)">Flights, upgrades & extras</div>
+            </div>
+          </div>
+        </div>
+
+        <div style="margin-top:14px" class="card">
+          <h3 style="margin-top:0">In‑flight experience</h3>
+          <p style="color:var(--muted)">Comfortable cabins, curated dining, and on‑demand entertainment for all classes.</p>
+        </div>
+      </div>
+
+      <div class="support">
+        <h4 style="margin-top:0">Need help?</h4>
+        <p style="color:var(--muted)">24/7 customer support, airport services, visa & travel rules — sab details yahan milenge.</p>
+        <div style="margin-top:12px">
+          <button class="btn-primary" style="width:100%">Contact support</button>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding-top:16px">
+        <div>© AlSafa Airways — Template (All content original)</div>
+        <div style="color:var(--muted)">English • Help • Terms • Privacy</div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
